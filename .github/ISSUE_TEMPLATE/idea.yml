@@ -1,0 +1,18 @@
+name: Suggest a change
+description: Share a gameplay idea or a performance improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe your setup and what gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: How should it work?
+      description: A small example helps me understand the idea.
+    validations:
+      required: true

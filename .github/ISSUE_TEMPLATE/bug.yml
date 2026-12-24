@@ -1,0 +1,43 @@
+name: Report a bug
+description: Help me reproduce a problem in Copper Golem Unbound.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Remove personal data and secrets before posting.
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft, NeoForge and Copper Golem Unbound versions
+      description: Include all three exact versions and the modpack name if applicable.
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where did this happen?
+      options:
+        - Singleplayer
+        - Dedicated server
+        - LAN world
+        - Other or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: Describe the smallest setup, the items involved and what you did.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or short log excerpts
+      description: For sorting problems, show the containers and their contents.
