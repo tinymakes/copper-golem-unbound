@@ -1,8 +1,11 @@
 # Copper Golem Unbound
 
 A copper golem should be able to sort a workshop without wandering into the one next door.
-I built this Minecraft Java mod for NeoForge to help golems find reachable storage,
-respect item frame filters and share deliveries.
+Copper Golem Unbound helps golems find reachable storage, follow item frame filters
+and share deliveries in Minecraft Java Edition.
+
+For reports from NeoForge, Fabric, Quilt or Forge, please include the loader version.
+If you use Fast Item Frames, include its version too.
 
 ## Need a hand?
 
