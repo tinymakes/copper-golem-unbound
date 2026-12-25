@@ -5,10 +5,22 @@ body:
   - type: markdown
     attributes:
       value: Reports are public. Remove personal data and secrets before posting.
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Which loader are you using?
+      options:
+        - NeoForge
+        - Fabric
+        - Quilt
+        - Forge
+        - Unsure
+    validations:
+      required: true
   - type: input
     id: versions
     attributes:
-      label: Minecraft, NeoForge and Copper Golem Unbound versions
+      label: Minecraft, loader and Copper Golem Unbound versions
       description: Include all three exact versions and the modpack name if applicable.
     validations:
       required: true
